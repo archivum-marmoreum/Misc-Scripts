@@ -2,5 +2,5 @@
 PowerShell/.vscode/settings.json
 Installers/Output
 Installers/Test
-.vscode/settings.json
-AutoHotkey2.0/HStrings.ahk
+.vscode/
+AutoHotkey2.0/HStrings_private.ahk

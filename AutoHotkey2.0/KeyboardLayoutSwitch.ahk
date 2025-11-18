@@ -4,6 +4,7 @@
 CodeEn := "00000419"
 CodeRu := "00000409"
 CodeJP := "00000411"
+CodeEl := "00000408"
 CodeHKTC := "00000404"
 CodeKR := "00000412"
 CodeAkkad := "0000045A"
@@ -32,3 +33,4 @@ ChangeKeyboardLayout(LocaleID, LayoutID := 2) {
 <^Numpad4:: ChangeKeyboardLayout(CodeHKTC) ; HK TChinese MS Bopomofo
 <^Numpad5:: ChangeKeyboardLayout(CodeKR) ; KR MS IME
 <^Numpad6:: ChangeKeyboardLayout(CodeAkkad) ; Šumeru-Akkaditum Cuneiform
+<^Numpad0:: ChangeKeyboardLayout(CodeEl) ; Greek
